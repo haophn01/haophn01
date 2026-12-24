@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=haophn01&label=Profile%20views&color=0e75b6&style=flat" alt="haophn01" />
 </p>
 
-- 👨‍💻 All of my projects are available at [haophan.dev](https://haophan.dev)
+<!-- - 👨‍💻 All of my projects are available at [haophan.dev](https://haophan.dev) -->
 
 - 📫 How to reach me: **howardphan99@gmail.com**
 
